@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;700&family=Cormorant+Garamond:ital,wght@0,400;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Montserrat", sans-serif;
+  --font-accent: "Cormorant Garamond", serif;
+
+  --color-primary: #1C1917;
+  --color-cta: #CA8A04;
+  --color-bg: #FAFAF9;
+  --color-text: #292524;
+  --color-accent: #78716C;
+}
+
+@layer base {
+  body {
+    @apply bg-bg text-text font-sans selection:bg-cta selection:text-white;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
+
+.stagger-entrance {
+  @apply opacity-0 translate-y-5;
+}
+
+.hover-lift {
+  @apply transition-all duration-300 hover:-translate-y-1 hover:shadow-lg;
+}
+
+.hover-glow {
+  @apply transition-all duration-300 hover:shadow-[0_0_20px_rgba(202,138,4,0.3)];
+}
